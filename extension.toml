@@ -1,0 +1,10 @@
+id = "mcp-server-tinyfish"
+name = "TinyFish MCP Server"
+description = "TinyFish web search, page fetching and web agents for Zed's Agent Panel, via TinyFish's hosted MCP server"
+version = "0.1.0"
+schema_version = 1
+authors = ["Keith Zhai <keith@tinyfish.io>"]
+repository = "https://github.com/KeithZhai/zed-mcp-server-tinyfish"
+
+[context_servers.mcp-server-tinyfish]
+name = "TinyFish MCP Server"

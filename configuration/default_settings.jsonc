@@ -1,0 +1,5 @@
+{
+  /// Optional: your TinyFish API key from https://agent.tinyfish.ai/api-keys.
+  /// Leave it null to sign in with your TinyFish account in the browser instead.
+  "tinyfish_api_key": null
+}
